@@ -1,0 +1,46 @@
+2026-03-27 16:52:06,125 INFO Starting CTCSS detector on 433.000 MHz using rtl_fm
+2026-03-27 16:52:06,125 INFO rtl_fm command: rtl_fm -f 433000000 -s 48000 -g 40 -p 0 -
+2026-03-27 16:52:06,129 WARNING rtl_fm: Found 1 device(s):
+2026-03-27 16:52:06,140 WARNING rtl_fm: 0:  Realtek, RTL2838UHIDIR, SN: 00000001
+2026-03-27 16:52:06,140 WARNING rtl_fm: 
+2026-03-27 16:52:06,141 WARNING rtl_fm: Using device 0: Generic RTL2832U OEM
+2026-03-27 16:52:06,384 WARNING rtl_fm: Found Rafael Micro R820T tuner
+2026-03-27 16:52:06,564 WARNING rtl_fm: Tuner gain set to 40.20 dB.
+2026-03-27 16:52:06,610 WARNING rtl_fm: Tuned to 433252000 Hz.
+2026-03-27 16:52:06,611 WARNING rtl_fm: Oversampling input by: 21x.
+2026-03-27 16:52:06,611 WARNING rtl_fm: Oversampling output by: 1x.
+2026-03-27 16:52:06,611 WARNING rtl_fm: Buffer size: 8.13ms
+2026-03-27 16:52:06,611 WARNING rtl_fm: Exact sample rate is: 1008000.009613 Hz
+2026-03-27 16:52:06,699 WARNING rtl_fm: Sampling at 1008000 S/s.
+2026-03-27 16:52:06,699 WARNING rtl_fm: Output at 48000 Hz.
+2026-03-27 16:52:06,816 DEBUG Audio chunk: samples=4096, RMS=0.044, peak=0.486
+2026-03-27 16:52:06,945 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.029
+2026-03-27 16:52:06,945 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.029
+2026-03-27 16:52:07,075 DEBUG Audio chunk: samples=4096, RMS=0.011, peak=0.029
+2026-03-27 16:52:07,204 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.029
+2026-03-27 16:52:07,205 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.029
+2026-03-27 16:52:07,205 DEBUG Pre-filter chunk: RMS=0.021212, peak=0.485687, min=-0.478912, max=0.485687
+2026-03-27 16:52:07,208 DEBUG Filtered chunk: samples=24000, RMS=0.012615, peak=0.050804
+2026-03-27 16:52:07,291 INFO CTCSS detected: 67.0 Hz (power 1.43e+04)
+2026-03-27 16:52:07,333 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.028
+2026-03-27 16:52:07,464 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.030
+2026-03-27 16:52:07,464 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.029
+2026-03-27 16:52:07,595 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.031
+2026-03-27 16:52:07,725 DEBUG Audio chunk: samples=4096, RMS=0.011, peak=0.030
+2026-03-27 16:52:07,725 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.028
+2026-03-27 16:52:07,726 DEBUG Pre-filter chunk: RMS=0.011892, peak=0.031433, min=-0.031433, max=0.016693
+2026-03-27 16:52:07,728 DEBUG Filtered chunk: samples=24000, RMS=0.012472, peak=0.021953
+2026-03-27 16:52:07,820 INFO CTCSS detected: 67.0 Hz (power 1.31e+04)
+2026-03-27 16:52:07,853 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.028
+2026-03-27 16:52:07,985 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.028
+2026-03-27 16:52:07,985 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.029
+2026-03-27 16:52:08,115 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.030
+2026-03-27 16:52:08,245 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.029
+2026-03-27 16:52:08,246 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.030
+2026-03-27 16:52:08,246 DEBUG Pre-filter chunk: RMS=0.011981, peak=0.029877, min=-0.029877, max=0.015594
+2026-03-27 16:52:08,248 DEBUG Filtered chunk: samples=24000, RMS=0.012594, peak=0.022044
+2026-03-27 16:52:08,347 INFO CTCSS detected: 67.0 Hz (power 1.31e+04)
+2026-03-27 16:52:08,374 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.029
+2026-03-27 16:52:08,505 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.030
+2026-03-27 16:52:08,505 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.029
+2026-03-27 16:52:08,635 DEBUG Audio chunk: samples=4096, RMS=0.012, peak=0.030
