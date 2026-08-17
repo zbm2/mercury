@@ -1,0 +1,12 @@
+Notes
+
+nicolas@Nicolas-Z690:~/Documents/Mercury$
+ ~/Documents/Mercury/bin/python ctcss_detector_cli.py --freq 433.0 --gain 40
+
+Uses rtl_fm for FM demodulation, pipes audio to Python for CTCSS detection.
+Bypasses pyrtlsdr compatibility issues.
+
+Only this version works. The others using pyrtl failed due to sundry
+version/compatibility issues.
+
+ 
